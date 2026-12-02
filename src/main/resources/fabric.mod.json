@@ -1,0 +1,21 @@
+{
+  "schemaVersion": 1,
+  "id": "newyeargift",
+  "version": "${version}",
+  "name": "New Year Gift Box",
+  "description": "Новогодняя подарочная коробка с GUI на 3 слота. Серверный мод: клиентам ничего ставить не нужно.",
+  "authors": ["K1RCO_OFFICIAL"],
+  "license": "MIT",
+  "environment": "*",
+  "entrypoints": {
+    "main": ["ru.newyeargift.NewYearGift"]
+  },
+  "depends": {
+    "fabricloader": ">=0.17.0",
+    "minecraft": "~1.21.11",
+    "java": ">=21",
+    "fabric-api": "*",
+    "polymer-core": "*",
+    "sgui": "*"
+  }
+}
